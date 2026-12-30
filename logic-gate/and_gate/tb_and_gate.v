@@ -1,5 +1,5 @@
-'timescale 1ns/1ps
-module tb and_gate;
+`timescale 1ns/1ps
+module tb_and_gate;
 reg a, b;
 wire y;
 and_gate uut(
@@ -8,7 +8,6 @@ and_gate uut(
 	.y(y)
 );
 initial begin
-	#10;
 	a = 0; b = 0;
 	#10;
 	a = 0; b = 1;
@@ -17,6 +16,6 @@ initial begin
 	#10;
 	a = 1; b = 1;
 	#100;
-	$stop;
+	$finish;
 end
 endmodule 
