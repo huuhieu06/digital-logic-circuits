@@ -1,4 +1,4 @@
-'timescale 1ns/1ps
+`timescale 1ns/1ps
 module tb_or_gate;
 reg a, b;
 wire y;
