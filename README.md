@@ -2,27 +2,17 @@
 
 Repository lưu trữ các bài thực hành thiết kế và mô phỏng mạch logic số bằng Verilog HDL.
 
-## 1. Introduction
+## 1. Tổng quan
 
 Thiết kế mạch logic tổ hợp và kiểm chứng bằng ModelSim.
 
-## 2. Tools & Technologies
+## 2. Công cụ sử dụng 
 
 - **HDL:** Verilog
 - **Simulation:** ModelSim Intel FPGA Edition 2020.1
 - **Operating System:** Windows
 
-## 3. Project Contents
-
-| No. | Circuit | Description |
-|---|---|---|
-| 01 | AND Gate | Cổng logic AND |
-| 02 | OR Gate | Cổng logic OR |
-| 03 | XOR Gate | Cổng logic XOR |
-| 04 | Adder | Mạch cộng |
-| 05 | Comparator | Mạch so sánh |
-
-## 4. Repository Structure
+## 3. Cấu trúc thư mục
 
 ```text
 mach-to-hop/
@@ -45,7 +35,7 @@ mach-to-hop/
     ├── mach_so_sanh.v
     └── tb_mach_so_sanh.v
 ```
-### 5. Các lệnh mô phỏng trên ModelSim 
+### 4. Các lệnh mô phỏng trên ModelSim 
 ```tcl
 cd {link_to_folder}
 vlib work
@@ -57,7 +47,7 @@ run -all
 radix binary
 quit -sim
 ```
-### 7. Ghi chú 
+### 5. Ghi chú 
 - `cd`: Di chuyển đến thư mục dự án.
 - `vlib work`: Tạo thư viện làm việc.
 - `vmap work work`: Ánh xạ thư viện làm việc.
@@ -68,4 +58,3 @@ quit -sim
 - `run -all`: Chạy mô phỏng cho đến khi gặp lệnh `$finish` hoặc `$stop`.
 - `quit -sim`: Kết thúc phiên mô phỏng hiện tại.
 
-GitHub: [huuhieu06](https://github.com/huuhieu06)
